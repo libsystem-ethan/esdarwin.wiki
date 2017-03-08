@@ -5,7 +5,7 @@ Here are some instructions on building dyld. Please read ["Getting Started"](htt
 There are 7 libraries that dyld depends on:
 * [`libcxxabi`](https://github.com/e-t-h-a-n/esdarwin/wiki/libcxxabi)
 * [`Libc`](https://github.com/e-t-h-a-n/esdarwin/wiki/Libc) (use the "libc dyld" target)
-* [`libcompiler_rt`](https://github.com/e-t-h-a-n/esdarwin/wiki/clang)
+* [`libcompiler_rt`](https://github.com/e-t-h-a-n/esdarwin/wiki/libcompiler_rt)
 * [`libsystem_kernel`](https://github.com/e-t-h-a-n/esdarwin/wiki/libsystem_kernel)
 * [`libplatform`](https://github.com/e-t-h-a-n/esdarwin/wiki/libplatform)
 * [`libpthread`](https://github.com/e-t-h-a-n/esdarwin/wiki/libpthread) (use the "pthread dyld" target)
