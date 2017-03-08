@@ -15,15 +15,20 @@ Apple likely uses their own `libcxxabi` project, however it is not open source o
 2. You will also need Apple's [`clang`](https://github.com/e-t-h-a-n/esdarwin/wiki/clang) sources.
 3. Extract the `libcxxabi` sources into `clang-X.Y.Z/src/projects/libcxxabi`
 4. Create a build directory for `libcxxabi` (I usually use `clang-X.Y.Z/src/projects/libcxxabi-build`)
-5. Configure and generate project files with CMake
-```
-cmake -G "Unix Makefiles" /path/to/libcxxabi/sources/ -DLLVM_PATH=/path/to/clang/sources/ -DCMAKE_OSX_ARCHITECTURES="i386;x86_64"
-```
-6. Build with make
-```
-make
-```
-7. Install into a destroot
-```
-make install DESTDIR=/path/to/binary/distribution/
-```
+5. Configure and generate project files with CMake:
+
+    ```
+    cmake -G "Unix Makefiles" /path/to/libcxxabi/sources/ -DLLVM_PATH=/path/to/clang/sources/ -DCMAKE_OSX_ARCHITECTURES="i386;x86_64"
+    ```
+
+6. Build with make:
+
+   ```
+   make
+   ```
+
+7. Install into a destroot:
+
+   ```
+   make install DESTDIR=/path/to/binary/distribution/
+   ```
