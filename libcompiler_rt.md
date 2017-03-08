@@ -23,6 +23,7 @@ Here are some instructions on building libcompiler_rt. Please read ["Getting Sta
 ## Building
 
 1. Download the clang source code [`clang`](https://github.com/e-t-h-a-n/esdarwin/wiki/clang) sources.
+
 2. `cd` into the source code directory
 3. Build the library:
    (note that `$OBJROOT`, `$SYMROOT` and `$DSTROOT` must exist for this to succeed)
