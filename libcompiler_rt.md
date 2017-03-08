@@ -12,7 +12,7 @@ Here are some instructions on building libcompiler_rt. Please read ["Getting Sta
     -DCOMPILER_RT_ENABLE_TVOS=OFF` \
     ```
 
-I might include this in a patch soon, but it's a simple change so I may not get round to it for a while.
+    I might include this in a patch soon, but it's a simple change so I may not get round to it for a while.
 
 ## Requirements
 
