@@ -27,8 +27,9 @@ Apple likely uses their own `libcxxabi` project, however it is not open source o
    make
    ```
 
-7. Install into a destroot:
+## Creating a binary archive / distribution / darwinbuild "root"
 
-   ```
-   make install DESTDIR=/path/to/binary/distribution/
-   ```
+Use `make` to create a binary distribution:
+```
+make install DESTDIR=/path/to/binary/distribution/
+```
