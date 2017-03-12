@@ -17,7 +17,7 @@ Install the static libraries from here into `$(SDKROOT)/usr/local/lib/dyld/` and
 
 Please patch the dyld source tree against `macos-10123/patches/dyld-421.2/dyld-421.2.diff`. Use the command:
 ```
-patch -p1 < dyld-421.2.diff
+patch -p2 < dyld-421.2.diff
 ```
 
 ## Building
