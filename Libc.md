@@ -6,7 +6,7 @@ The sources may need some slight tweaking in order to get them to compile. I hav
 
 ## Requirements
 
-* Xcode
+* Xcode / Xcode Command Line Tools
 
 ## Building
 
@@ -16,6 +16,5 @@ The sources may need some slight tweaking in order to get them to compile. I hav
 ## Creating a binary archive / distribution / darwinbuild "root"
 
 Use `xcodebuild` to create a binary distribution:
-```
-xcodebuid install -sdk macosx.internal SDKROOT="macosx.internal" SRCROOT="$PWD" OBJROOT="$PWD/obj" SYMROOT="$PWD/sym" DSTROOT="/path/to/binary/distribution"
-```
+
+    xcodebuid install -sdk macosx.internal SDKROOT="macosx.internal" SRCROOT="$PWD" OBJROOT="$PWD/obj" SYMROOT="$PWD/sym" DSTROOT="/path/to/binary/distribution"
