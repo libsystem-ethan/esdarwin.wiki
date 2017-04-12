@@ -2,7 +2,7 @@ Here are some instructions on building libplatform. Please read ["Getting Starte
 
 ## Patches
 
-* Check under `macos-XYZ/patches/libplatform-A.B.C` for Xcode project files and a patch for a specific release of `libplatform`. Note that for libplatform-126.50.8 (macOS 10.12.4), I have included a patch from the last release that may be needed (it works without the patch for me now, but it didn't previously, so I decided to include it just in case).
+* Check under `macos-XYZ/patches/libplatform-A.B.C` for Xcode project files and a patch for a specific release of `libplatform`. Note that for libplatform-126.50.8 (macOS 10.12.4), I have included a patch from the previous release that may be needed (it works without the patch for me now, but it didn't previously, so I decided to include it just in case).
 
 ## Requirements
 
