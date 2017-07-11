@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Requirements
 * A Mac (preferably running the version of macOS that corresponds to the version of Darwin that you would like to build)
 * [Xcode and The Xcode Command-Line Tools](https://developer.apple.com/downloads/)
