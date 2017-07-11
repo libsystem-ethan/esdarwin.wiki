@@ -42,4 +42,4 @@ and link to corecrypto by adding `-Wl,-upward-lcorecrypto` to `UPWARD_LDFLAGS` i
 
 ### Notes about exit():
 
-`void exit(int status)` is called when the `int main()` function of a C program `return`s. Apple does not make their implementation of `exit` open-source (the last one was from `Libc-997.90.3/stdlib/FreeBSD/exit.c`). If exit doesn't include a call to `_exit` (which is the symbol `__exit` from `libsystem_kernel.dylib`) then all C/C++ will exit in a segmentation fault 
+`void exit(int status)` is called when the `int main()` function of a C program `return`s. Apple does not make their implementation of `exit` open-source (the last one was from `Libc-997.90.3/stdlib/FreeBSD/exit.c`). If exit doesn't include a call to `_exit` (which is the symbol `__exit` from `libsystem_kernel.dylib`) then all C/C++ programs will exit in a segmentation fault 
