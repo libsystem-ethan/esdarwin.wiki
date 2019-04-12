@@ -62,18 +62,18 @@ I think it's pretty self-explanatory what each directory is for, but here are so
 
 ## Creating SDKs
 
-Once you have downloaded the Darwin sources, extracted them and cloned this repository (one day my DarwinBuilder may be able to this whole step for you, but it's nowhere near completed yet, so this will have to be done manually), you will need to complete `installhdrs` for every project. To help with this, I created `useful-scripts/darwin-header-installer/darwin-header-installer`. To use this, define:
+Once you have downloaded the Darwin sources, extracted them and cloned this repository (one day my DarwinBuilder may be able to do this whole step for you, but it's nowhere near completion yet, so this will have to be done manually), you will need to complete `installhdrs` for every project. To help with this, I created `useful-scripts/darwin-header-installer/darwin-header-installer`. To use this, define:
 * `PROJECTS` as the directory containing all the extracted sources
 * `INDIVIDUAL_HEADER_OUT` to the output directory containing headers grouped by project
 * `COMBINED_HEADER_OUT` as the output directory for all headers
 
-Then you will need to make a copy of the default macOS SDK. In your copy, edit SDKSettings.plist. You will need to change:
+Then you will need to make a copy of the default macOS SDK. In your copy, edit `SDKSettings.plist`. You will need to change:
 * `CanonicalName` to something other than `macosx`. `macosx.internal` is a good choice, as lots of Darwin projects  are set to use this by default.
 * `DisplayName` to something that will recognisable from within Xcode.
 
-When done, ensure that you have a symlink to the SDK in `/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/`. Then, use `rsync` to copy all of the headers from COMBINED_HEADER_OUT to the SDK. The rsync command should look something like:
+When done, ensure that you have a symlink to the SDK in `/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/`. Then, use `rsync` to copy all of the headers from `COMBINED_HEADER_OUT` to the SDK. The rsync command should look something like:
 ```
-rsync -arP $COMBINED_HEADER_OUR/ $SDKROOT/
+rsync -KPlar $COMBINED_HEADER_OUR/ $SDKROOT/
 ```
 Where SDKROOT is your new SDK. Remember to ensure that all paths end in slashes otherwise rsync may not copy the headers over.
 
